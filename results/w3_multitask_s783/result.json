@@ -1,0 +1,51 @@
+{
+  "model": "w3_multitask_s783",
+  "group": "POLICY",
+  "stage": "S-train",
+  "metric": "min_task_skill",
+  "value": -0.0611,
+  "baseline": null,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.0
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-23 19:10:06",
+  "extra": {
+    "seed": 783,
+    "item": "MultiTaskPolicy",
+    "steps": 200000,
+    "per_task_skill": {
+      "lerobot/pusht_keypoints": 0.8747,
+      "lerobot/xarm_lift_medium": -0.0611
+    },
+    "skill_1sample": {
+      "lerobot/pusht_keypoints": 0.827,
+      "lerobot/xarm_lift_medium": -0.7164
+    },
+    "eval_samples": 8,
+    "tasks": [
+      "lerobot/pusht_keypoints",
+      "lerobot/xarm_lift_medium"
+    ],
+    "chunks": {
+      "lerobot/pusht_keypoints": [
+        23219,
+        2431
+      ],
+      "lerobot/xarm_lift_medium": [
+        18000,
+        2000
+      ]
+    },
+    "data_notes": "",
+    "peak_vram_gb": 0.06,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 1.1031712004899978,
+  "last10_loss": 0.8743531706303358,
+  "steps": 200000,
+  "gpu_h": 0.123,
+  "end": "2026-12-23 19:17:30"
+}

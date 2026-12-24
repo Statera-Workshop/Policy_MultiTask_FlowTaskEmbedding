@@ -1,0 +1,11 @@
+{
+  "tag": "v1.0",
+  "assets": [
+    {
+      "file": "w3v3_multitask_model.pth",
+      "run": "w3v3_multitask",
+      "sha256": "eccda289f2c015129830dc61748cb79bf5d328694cdc5e2ef3f70dc12b8b0c9e",
+      "bytes": 3526669
+    }
+  ]
+}
