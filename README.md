@@ -8,7 +8,7 @@ Part of the Physical AI Spider Grid (PAI-SG) Phase 2 series of the Statera Worki
 
 | item | function (Taxonomy v0.8) | learning paradigm | evidence_level | S verdict (seed 777) | value |
 |---|---|---|---|---|---|
-| MultiTaskPolicy | M08 control.action_policy | imitation | from_scratch | pass | 0.855 mean over 4 seeds (range 0.830 - 0.870) |
+| MultiTaskPolicy | M08 control.action_policy | imitation | from_scratch | pass | 0.849 mean over 12 seeds (range 0.826 - 0.871) |
 
 ## Method
 
@@ -24,6 +24,14 @@ Paper: multi-task imitation with task conditioning; Lipman et al., Flow Matching
 | w3v3_multitask_s778 | 778 | pass | min_task_skill | 0.853 | 0.459 -> 0.185 | 0.12 | steps=200000, peak_vram_gb=0.120 |
 | w3v3_multitask_s779 | 779 | pass | min_task_skill | 0.870 | 0.457 -> 0.182 | 0.12 | steps=200000, peak_vram_gb=0.120 |
 | w3v3_multitask_s780 | 780 | pass | min_task_skill | 0.830 | 0.455 -> 0.191 | 0.12 | steps=200000, peak_vram_gb=0.120 |
+| w3v3_multitask_s781 | 781 | pass | min_task_skill | 0.830 | 0.454 -> 0.184 | 0.12 | steps=200000, peak_vram_gb=0.120 |
+| w3v3_multitask_s782 | 782 | pass | min_task_skill | 0.844 | 0.464 -> 0.188 | 0.12 | steps=200000, peak_vram_gb=0.120 |
+| w3v3_multitask_s783 | 783 | pass | min_task_skill | 0.860 | 0.457 -> 0.187 | 0.12 | steps=200000, peak_vram_gb=0.120 |
+| w3v3_multitask_s784 | 784 | pass | min_task_skill | 0.861 | 0.461 -> 0.185 | 0.12 | steps=200000, peak_vram_gb=0.120 |
+| w3v3_multitask_s785 | 785 | pass | min_task_skill | 0.871 | 0.454 -> 0.185 | 0.12 | steps=200000, peak_vram_gb=0.120 |
+| w3v3_multitask_s786 | 786 | pass | min_task_skill | 0.826 | 0.456 -> 0.187 | 0.12 | steps=200000, peak_vram_gb=0.120 |
+| w3v3_multitask_s787 | 787 | pass | min_task_skill | 0.832 | 0.457 -> 0.188 | 0.12 | steps=200000, peak_vram_gb=0.120 |
+| w3v3_multitask_s788 | 788 | pass | min_task_skill | 0.847 | 0.458 -> 0.183 | 0.12 | steps=200000, peak_vram_gb=0.120 |
 
 Reference - v2: PushT + xarm_lift_medium, mean of 8 samples:
 
